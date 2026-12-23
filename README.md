@@ -67,6 +67,23 @@ The current TypeScript configuration flags `testcases[0]` in the tester as possi
 - Maria Zaza
 - Michail Vitantzakis
 
+## Related Coursework
+
+### [Blockchain Foundations — Theory](https://github.com/maria-zaza/blockchain-foundations-theory)
+
+The theoretical component of the course, covering the mathematical
+and cryptographic foundations of blockchain protocols.
+
+Topics include:
+
+- Cryptographic Hash Functions and Digital Signatures
+- Merkle Trees and Sparse Merkle Trees
+- Bitcoin Backbone Protocol
+- Proof of Work and Proof of Stake
+- Byzantine Fault Tolerance
+- Consensus Security, Safety, and Liveness
+- Probabilistic Analysis of Blockchain Protocols
+
 ## License
 
 [MIT License](LICENSE)
